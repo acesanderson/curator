@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "curator-new"
+version = "0.1.0"
+description = "LinkedIn Learning course retrieval and ranking system"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic>=2.12.5",
+    "headwater_api",
+    "headwater_client",
+    "dbclients",
+    "kramer",
+    "conduit",
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+]
+
+[tool.uv.sources]
+headwater_api    = { path = "../../Brian_Code/headwater/headwater-api",    editable = true }
+headwater_client = { path = "../../Brian_Code/headwater/headwater-client", editable = true }
+dbclients        = { path = "../../Brian_Code/dbclients-project",          editable = true }
+kramer           = { path = "../../Brian_Code/kramer-project",             editable = true }
+conduit          = { path = "../../Brian_Code/conduit-project",            editable = true }
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/curator_new"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/curator_new/py.typed"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

@@ -1,0 +1,10 @@
+{"query_id": "q001", "query": "SEO fundamentals for content marketers", "relevant_course_ids": null, "notes": "Broad, well-defined — should be easy"}
+{"query_id": "q002", "query": "Python for data scientists who know R", "relevant_course_ids": null, "notes": "Transfer learning framing — vocabulary mismatch risk"}
+{"query_id": "q003", "query": "leadership skills for software engineers moving into management", "relevant_course_ids": null, "notes": "Ambiguous — IC vs. manager framing"}
+{"query_id": "q004", "query": "financial modeling in Excel", "relevant_course_ids": null, "notes": "Narrow, well-defined — good calibration anchor"}
+{"query_id": "q005", "query": "prompt engineering for product managers", "relevant_course_ids": null, "notes": "Niche, emerging — tests catalog depth"}
+{"query_id": "q006", "query": "communication skills", "relevant_course_ids": null, "notes": "Genuinely ambiguous — expected low-precision result"}
+{"query_id": "q007", "query": "AI governance and responsible AI for enterprise", "relevant_course_ids": null, "notes": "Niche, policy-heavy — tests vocabulary coverage"}
+{"query_id": "q008", "query": "finance fundamentals for software engineers", "relevant_course_ids": null, "notes": "Multi-disciplinary — tests cross-domain retrieval"}
+{"query_id": "q009", "query": "advanced SQL for analytics engineers", "relevant_course_ids": null, "notes": "Level-specific — tests level discrimination"}
+{"query_id": "q010", "query": "Excel basics", "relevant_course_ids": null, "notes": "Beginner, very broad — should be high-precision calibration anchor"}
